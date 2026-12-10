@@ -1,8 +1,8 @@
 ---
-title: "First Officer to Captain — The Complete Airline Career Timeline and Salary Progression (2026)"
+title: "First Officer to Captain Career Timeline in India: Hours, Salary & Upgrades"
 tag: "Career Guide"
 date: "2026-03-06T18:30:00.000Z"
-excerpt: "Flight hours, ATPL requirements, command upgrade process, and compensation milestones from Junior First Officer to Senior Captain."
+excerpt: "How long does it take to go from First Officer to Captain in India? See exact ATPL flight hour milestones, command upgrade exams, and airline salary progression in 2026."
 readTime: "9 min"
 img: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1920&q=60"
 ---
@@ -83,9 +83,9 @@ Achieving airline command early in your career depends on the quality and discip
 
 ## Start Your Journey with Aviora Aviation Academy
 
-- **Complete Pilot Pathway:** Explore our [Commercial Pilot Training Program](/programs/pilot-training).
-- **Jet Endorsement Options:** View our [A320, B737, and ATR Type Rating Programs](/programs/type-rating).
-- **Ground Academy Infrastructure:** Tour our digital classrooms and simulator suites on our [Facilities Page](/facilities).
+- **Commercial Pilot License Training:** Start from zero with our [DGCA ground classes in Hyderabad](/programs/pilot-training).
+- **Jet Endorsement Options:** View our [A320, B737, and ATR Type Rating in India](/programs/type-rating) preparation.
+- **Cabin Crew Career Track:** Explore our [6-month Cabin Crew training in Hyderabad](/programs/cabin-crew).
 - **Industry Outlook:** Read our analysis of the [India Aviation Boom & Career Opportunities 2026–2030](/blog/india-aviation-boom-careers-2026-2030).
 
 Ready to begin your journey to the captain's seat? [Apply for Admission](/admissions) or [Contact our Admissions Team](/contact) today.

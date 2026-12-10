@@ -6,6 +6,9 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: "Aviation Blog | Aviora Aviation Academy",
   description: "Insights and guides from our expert instructors.",
+  alternates: {
+    canonical: "https://avioraaviation.in/blog",
+  },
 };
 
 export default async function Page() {

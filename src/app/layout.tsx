@@ -43,7 +43,6 @@ export const metadata: Metadata = {
     images: ['https://avioraaviation.in/og-image.jpg'],
   },
   robots: { index: true, follow: true },
-  alternates: { canonical: './' },
   manifest: '/manifest.json',
 };
 
@@ -83,27 +82,51 @@ export default function RootLayout({
 
         <script
           type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "Organization",
-                "name": "Aviora",
-                "url": "https://avioraaviation.in",
-                "logo": "https://avioraaviation.in/logos/Aviora%20Footer%20Logo.png",
-                "sameAs": [
-                  "https://www.instagram.com/aviora.aviation?igsh=MTRmenRwMmFpNHB3Yw%3D%3D&utm_source=qr",
-                  "https://www.youtube.com/@AvioraAviation",
-                  "https://www.facebook.com/share/1NNU5QEtTv/?mibextid=wwXIfr"
-                ],
-                "contactPoint": {
-                  "@type": "ContactPoint",
-                  "telephone": "+91-6309342416",
-                  "contactType": "customer service",
-                  "email": "Admissions@avioraacademy.com"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": ["EducationalOrganization", "LocalBusiness"],
+              "name": "Aviora Aviation Academy",
+              "url": "https://avioraaviation.in",
+              "logo": "https://avioraaviation.in/logos/Aviora%20Footer%20Logo.png",
+              "telephone": "+91-6309342416",
+              "email": "Admissions@avioraacademy.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Block No 5, 8-5-255/66, Inner Ring Road, Defence Colony, Kharmanghat",
+                "addressLocality": "Hyderabad",
+                "addressRegion": "Telangana",
+                "postalCode": "500079",
+                "addressCountry": "IN"
+              },
+              "openingHoursSpecification": [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                  "opens": "09:00",
+                  "closes": "17:00"
+                },
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": "Saturday",
+                  "opens": "09:00",
+                  "closes": "15:00"
                 }
-              })
-            }}
-          />
+              ],
+              // TODO: Replace with exact Google Business Profile Maps URL for hasMap
+              "hasMap": "https://maps.app.goo.gl/1mDtzgUFx5WT2NDX7?g_st=ic",
+              "sameAs": [
+                "https://www.instagram.com/aviora.aviation"
+              ],
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91-6309342416",
+                "contactType": "admissions",
+                "email": "Admissions@avioraacademy.com"
+              }
+            })
+          }}
+        />
         
         <IntroOverlay />
         <CustomCursor />

@@ -160,11 +160,11 @@ export default function PilotTrainingPage() {
       {/* INTRO STRIP */}
       <div className={s.introStrip}>
         <div className={s.introText}>
-          The Aviora pilot training program is structured in four sequential phases — each one building upon the last, each one non-negotiable. There are no shortcuts here.
+          The Aviora Commercial Pilot License (CPL) training program is structured in four sequential phases — each one building upon the last, each one non-negotiable. There are no shortcuts here.
         </div>
         <div className={s.introDivider} />
         <div className={s.introDetail}>
-          Designed to meet DGCA requirements in full, while exceeding them in every dimension that matters to airlines. Our cadets graduate with the technical knowledge and psychological composure that airline selection panels look for.
+          Designed to meet DGCA Commercial Pilot Licence requirements in full, while exceeding them in every dimension that matters to airlines. Our cadets graduate with the technical knowledge and psychological composure that airline selection panels look for.
         </div>
       </div>
 
@@ -273,13 +273,35 @@ export default function PilotTrainingPage() {
               <Link href="/contact" className={s.btnOutline}>Talk to a Pilot</Link>
             </div>
             <div className={s.ctaCardTrust}>
-              <span>South Indian&apos;s Biggest Aviation Facility</span>
+              <span>South India&apos;s Biggest Aviation Facility</span>
               <span className={s.dot}>·</span>
               <span>10 Airline Partners</span>
               <span className={s.dot}>·</span>
               <span>98% Placement</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* FAQS */}
+      <section className={s.dgcaSection}>
+        <div className={s.dgcaHead}>
+          <span className={s.eyebrow}>Frequently Asked Questions</span>
+          <h2 className={s.sectionH2}>Commercial Pilot License &amp; <em>DGCA Ground Classes</em></h2>
+        </div>
+        <div className={s.subjectsGrid}>
+          {[
+            { num: '01', name: "What is covered in Aviora's DGCA Ground Classes in Hyderabad?", desc: "Aviora covers all six DGCA Commercial Pilot License (CPL) subjects: Air Navigation, Air Regulations, Aviation Meteorology, Technical General, Technical Specific (Cessna 172), and RTR(A) Radio Telephony preparation in small batches of up to 15 cadets." },
+            { num: '02', name: "What is the difference between Commercial Pilot License and Commercial Pilot Licence?", desc: "Both terms refer to the same qualification (CPL). 'Commercial Pilot Licence' is the British/DGCA spelling used in Indian regulatory documents, while 'Commercial Pilot License' is the US/FAA spelling." },
+            { num: '03', name: "How long does the Commercial Pilot License (CPL) training take?", desc: "The complete Zero-to-CPL pathway takes 18 to 24 months, including 4–6 months of DGCA ground classes in Hyderabad, 2–3 months of Fixed Based Simulator (FBS) training, and 6–10 months of FAA-recognized flight training in the USA." },
+            { num: '04', name: "Are FAA flight hours from the USA valid for a DGCA Commercial Pilot Licence?", desc: "Yes. Flight hours logged at our FAA Part 141 partner school in Sacramento, California (200+ hours minimum) are fully recognized by DGCA for Commercial Pilot Licence conversion in India." },
+          ].map((faq, i) => (
+            <div className={s.subjectCard} key={i}>
+              <div className={s.subjectNum}>{faq.num}</div>
+              <h3 className={s.subjectName}>{faq.name}</h3>
+              <p className={s.subjectDesc}>{faq.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
 

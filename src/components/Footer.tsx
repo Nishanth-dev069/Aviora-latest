@@ -47,7 +47,7 @@ export default function Footer() {
               <img src="/logos/Aviora%20Footer%20Logo.png" alt="Aviora Aviation Academy" className={styles.logoImage} />
             </Link>
             <p className={styles.tagline}>Cleared for a Career Above the Clouds.</p>
-            <div className={styles.dgcaBadge}>South Indian&apos;s Biggest Aviation Facility</div>
+            <div className={styles.dgcaBadge}>South India&apos;s Biggest Aviation Facility</div>
             <div className={styles.socials}>
 
               <a href="https://www.instagram.com/aviora.aviation?igsh=MTRmenRwMmFpNHB3Yw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="Instagram">
@@ -100,7 +100,7 @@ export default function Footer() {
             <address className={styles.address}>
               <a href="https://maps.app.goo.gl/1mDtzgUFx5WT2NDX7?g_st=ic" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
                 Block No 5, 8-5-255/66, Inner Ring Road<br />
-                Defence Colony, Hyderabad, TG, 500079
+                Defence Colony, Kharmanghat, Hyderabad, Telangana 500079
               </a>
             </address>
             <a href="tel:+916309342416" className={styles.contactRow} onClick={() => sendGAEvent('phone_call_click', { location: 'Footer' })}>

@@ -5,6 +5,9 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: "Campus Gallery | Aviora Aviation Academy",
   description: "Explore our state-of-the-art aviation campus.",
+  alternates: {
+    canonical: "https://avioraaviation.in/gallery",
+  },
 };
 
 import fs from 'fs';

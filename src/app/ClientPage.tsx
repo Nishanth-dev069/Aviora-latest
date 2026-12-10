@@ -212,7 +212,7 @@ export default function HomePage() {
         <div className={styles.container}>
           <RevealOnScroll className={styles.sectionHead}>
             <div className={styles.eyebrowLight}>Flight Programs</div>
-            <h2 className={styles.sectionTitle}>Courses Built For Those<br />Who <em>Dare To Ascend</em></h2>
+            <h2 className={styles.sectionTitle}>Commercial Pilot License (CPL) Training<br /><em>&amp; Aviation Courses</em></h2>
             <p className={styles.sectionSub}>Every Aviora program is engineered by veteran captains who commanded the exact aircraft you are training for.</p>
           </RevealOnScroll>
           <div className={styles.programsGrid}>
@@ -243,6 +243,9 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+          <div style={{ textAlign: 'center', marginTop: '48px' }}>
+            <Link href="/programs" className={styles.btnOutline}>Explore All Programs &rarr;</Link>
+          </div>
         </div>
       </section>
 
@@ -250,7 +253,7 @@ export default function HomePage() {
       <section className={`${styles.facilitiesSection} ${styles.darkSection}`} id="facilities">
         <div className={styles.container}>
           <div className={`${styles.sectionHead} ${styles.twoColHead}`}>
-            <div><div className={`${styles.eyebrow} ${styles.eyebrowLight}`}>World-Class Infrastructure</div><h2 className={styles.sectionH2}>A Campus Built<br />For <em>Real Aviation</em></h2></div>
+            <div><div className={`${styles.eyebrow} ${styles.eyebrowLight}`}>World-Class Infrastructure</div><h2 className={styles.sectionH2} style={{ marginBottom: 0 }}>Aviation Academy<br />in <em>Hyderabad</em></h2></div>
             <p className={styles.bodyCopy} style={{ maxWidth: 360, alignSelf: 'flex-end' }}>Aviora&apos;s training environment is designed to replicate industry conditions from day one — not a classroom. A cockpit.</p>
           </div>
           <div className={styles.facilitiesGrid}>
@@ -263,7 +266,7 @@ export default function HomePage() {
       <section className={`${styles.mentorsSection} ${styles.darkSection}`} id="mentors">
         <div className={styles.container}>
           <div className={`${styles.eyebrow} ${styles.eyebrowDark}`}>The People Behind Your Wings</div>
-          <div className={styles.mentorsHeader}><h2 className={styles.sectionH2}>Learn From Those Who<br /><em>Commanded The Skies</em></h2><Link href="/mentors" className={styles.btnOutline}>Meet All Instructors &rarr;</Link></div>
+          <div className={styles.mentorsHeader}><h2 className={styles.sectionH2}>DGCA Ground Classes in Hyderabad<br /><em>Led By Airline Captains</em></h2><Link href="/mentors" className={styles.btnOutline}>Meet All Instructors &rarr;</Link></div>
           <div className={styles.mentorsGrid}>
             {MENTORS.map((m, i) => (
               <div className={styles.mentorCard} key={i} data-card-reveal>
@@ -314,7 +317,7 @@ export default function HomePage() {
             <div className={styles.globalStats}>
               <div className={styles.gsItem}><div className={styles.gsNum}>FAA</div><div className={styles.gsLabel}>Licensed Training Airports</div></div>
               <div className={styles.gsItem}><div className={styles.gsNum}>VFR+</div><div className={styles.gsLabel}>320 Days Flying Weather</div></div>
-              <div className={styles.gsItem}><div className={styles.gsNum}>DGCA</div><div className={styles.gsLabel}>Hasel free licence convertion to Indian or DGCA CPL.</div></div>
+              <div className={styles.gsItem}><div className={styles.gsNum}>DGCA</div><div className={styles.gsLabel}>Hassle-free license conversion to Indian or DGCA CPL.</div></div>
             </div>
           </div>
         </div>
@@ -325,8 +328,8 @@ export default function HomePage() {
         <div className={styles.container}>
           <div className={styles.legacyHeader}><div className={styles.eyebrowDark}>By the Numbers</div><h2 className={styles.sectionTitle}>Decades Of Excellence,<br /><em>Measured In Altitude</em></h2></div>
           <div className={styles.statsGrid}>
-            {[{ target: 100, suffix: '+', label: 'Pilots Graduated' }, { target: 98, suffix: '%', label: 'Placement Rate' }, { target: 5000, suffix: '+', label: 'Flight Hours Logged' }, { target: 10, suffix: '+', label: 'Airline Partners' }].map((stat, i) => (
-              <div key={i} className={styles.statItem} data-stat data-target={stat.target} data-suffix={stat.suffix}><div className={styles.statNumber} data-stat-num>0</div><div className={styles.statLabel}>{stat.label}</div></div>
+            {[{ target: 100, suffix: '+', initial: '100+', label: 'Pilots Graduated' }, { target: 98, suffix: '%', initial: '98%', label: 'Placement Rate' }, { target: 5000, suffix: '+', initial: '5,000+', label: 'Flight Hours Logged' }, { target: 10, suffix: '+', initial: '10+', label: 'Airline Partners' }].map((stat, i) => (
+              <div key={i} className={styles.statItem} data-stat data-target={stat.target} data-suffix={stat.suffix}><div className={styles.statNumber} data-stat-num>{stat.initial}</div><div className={styles.statLabel}>{stat.label}</div></div>
             ))}
           </div>
         </div>
@@ -386,7 +389,7 @@ export default function HomePage() {
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" /></svg>
               </div>
               <h3 className={styles.hcTitle}>Campus Headquarters</h3>
-              <div className={styles.hcText}><a href="https://maps.app.goo.gl/1mDtzgUFx5WT2NDX7?g_st=ic" target="_blank" rel="noopener noreferrer" style={{color:'inherit',textDecoration:'none'}}>Block No 5, 8-5-255/66, Inner Ring Road<br />Defence Colony, Hyderabad, TG, 500079</a></div>
+              <div className={styles.hcText}><a href="https://maps.app.goo.gl/1mDtzgUFx5WT2NDX7?g_st=ic" target="_blank" rel="noopener noreferrer" style={{color:'inherit',textDecoration:'none'}}>Block No 5, 8-5-255/66, Inner Ring Road<br />Defence Colony, Kharmanghat, Hyderabad, Telangana 500079</a></div>
             </div>
           </div>
         </div>
@@ -400,7 +403,7 @@ export default function HomePage() {
           <h2 className={styles.ctaTitle}>Are You Ready To<br /><em>Take The Controls?</em></h2>
           <p className={styles.ctaBody}>The cockpit waits only for those serious about the sky. Our 2026 intake is extremely limited — reserve your assessment today.</p>
           <div className={styles.ctaButtons}><Link href="/admissions" className={styles.btnCtaPrimary}>Enroll for 2026</Link><Link href="/contact" className={styles.btnCtaOutline}>Send an Enquiry</Link></div>
-          <div className={styles.ctaTrust}><span>South Indian's Biggest Aviation Facility</span><span className={styles.trustDot}>·</span><span>10 Airline Partners</span><span className={styles.trustDot}>·</span><span>98% Placement</span></div>
+          <div className={styles.ctaTrust}><span>South India&apos;s Biggest Aviation Facility</span><span className={styles.trustDot}>·</span><span>10 Airline Partners</span><span className={styles.trustDot}>·</span><span>98% Placement</span></div>
         </div>
       </section>
     </>

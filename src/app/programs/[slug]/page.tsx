@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ProgramHero from '@/components/programs/ProgramHero';
 import ProgramBody from '@/components/programs/ProgramBody';
@@ -225,6 +226,19 @@ const PROGRAMS = [
     certification: 'DGCA-endorsed Type Rating · A320 or B737 or ATR (programme dependent)',
   },
 ];
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const program = PROGRAMS.find((p) => p.slug === slug);
+  if (!program) return {};
+  return {
+    title: `${program.title} | Aviora Aviation Academy`,
+    description: program.desc,
+    alternates: {
+      canonical: `https://avioraaviation.in/programs/${slug}`,
+    },
+  };
+}
 
 export async function generateStaticParams() {
   return PROGRAMS.map((p) => ({ slug: p.slug }));

@@ -320,6 +320,7 @@ export default function ContactPage() {
 
           <div className={s.baseGrid}>
             <div className={s.mapWrap}>
+              {/* TODO: Replace the Google Maps embed src URL below with the exact Google Business Profile embed URL for Aviora Aviation Academy (Defence Colony, Kharmanghat, Hyderabad) */}
               <iframe
                 className={s.mapIframe}
                 src="https://maps.google.com/maps?q=17.3375712,78.5372053&t=&z=15&ie=UTF8&iwloc=&output=embed"

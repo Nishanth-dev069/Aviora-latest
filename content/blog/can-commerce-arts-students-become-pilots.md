@@ -1,8 +1,8 @@
 ---
-title: Can Commerce or Arts Students Become Pilots? Here Is the Real Answer
+title: "Can Commerce or Arts Students Become Pilots in India? NIOS Rule Explained"
 tag: Career Guide
 date: 2026-08-08T11:36:17.157Z
-excerpt: 'Yes, Commerce and Arts students can become commercial pilots in India. Here is exactly what the DGCA requires and how non Science students should prepare.'
+excerpt: "Yes, Commerce and Arts students can become commercial pilots in India. Learn the exact DGCA 10+2 Physics & Maths NIOS rule, eligibility steps, and how to start CPL training."
 readTime: 6 min
 img: /uploads/Students_studying_aviation_in_cl…_202608081832.jpeg
 ---
@@ -41,4 +41,4 @@ Yes. Training for a Commercial Pilot Licence can begin either straight after 12t
 
 ## Start Your Journey at AVIORA
 
-AVIORA Aviation Academy in Hyderabad structures its ground classes to support students from every academic background, including dedicated foundational sessions built specifically for non Science students. [Meet AVIORA's airline captain instructors](https://avioraaviation.in/mentors) or explore [AVIORA's Commercial Pilot Licence Program](https://avioraaviation.in/programs/pilot-training) to get started.
+AVIORA Aviation Academy in Hyderabad structures its [DGCA ground classes in Hyderabad](/programs/pilot-training) to support students from every academic background, including dedicated foundational sessions for non-Science students pursuing [Commercial Pilot License training](/programs/pilot-training). Looking at other aviation paths? Explore our [Cabin Crew course](/programs/cabin-crew) or [Type Rating preparation](/programs/type-rating), or [meet AVIORA's airline captain instructors](/mentors).

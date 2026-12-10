@@ -226,6 +226,27 @@ export default function CabinCrewPage() {
         </div>
       </section>
 
+      {/* FAQS */}
+      <section className={s.dgcaSection}>
+        <div className={s.dgcaHead}>
+          <span className={s.eyebrow}>Frequently Asked Questions</span>
+          <h2 className={s.sectionH2}>Cabin Crew Course <em>in Hyderabad</em></h2>
+        </div>
+        <div className={s.subjectsGrid}>
+          {[
+            { num: '01', name: "What is the duration of the Cabin Crew & Air Hostess course in Hyderabad?", desc: "Aviora's Cabin Crew training program is a 6-month intensive course covering aviation safety, emergency drills, in-flight hospitality, airline grooming, mock cabin simulations, and airline interview preparation." },
+            { num: '02', name: "What are the eligibility criteria for Cabin Crew training in India?", desc: "Candidates must have completed 10+2 in any stream from a recognized board, be between 18 and 27 years old, meet airline height standards (157 cm for females / 170 cm for males), have no visible tattoos, and be fluent in English." },
+            { num: '03', name: "Does Aviora prepare students for IndiGo and international airline interviews?", desc: "Yes. Phase 4 includes 9 weeks of dedicated mock drills, group discussions, grooming checks, and 1-on-1 interview coaching tailored to IndiGo, Air India, Akasa Air, Emirates, and Qatar Airways selection processes." },
+          ].map((faq, i) => (
+            <div className={s.subjectCard} key={i}>
+              <div className={s.subjectNum}>{faq.num}</div>
+              <h3 className={s.subjectName}>{faq.name}</h3>
+              <p className={s.subjectDesc}>{faq.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
     </main>
   );
 }

@@ -25,7 +25,9 @@ export async function generateMetadata(
     const imageUrl = heroImage.startsWith('http') ? heroImage : `https://avioraaviation.in${heroImage}`;
     
     return {
-      title: `${post.title} | Aviora`,
+      title: {
+        absolute: post.title,
+      },
       description: (post.excerpt as string) || post.title,
       alternates: {
         canonical: `https://avioraaviation.in/blog/${params.slug}`,
@@ -51,6 +53,61 @@ export async function generateMetadata(
     return {};
   }
 }
+
+const BLOG_FAQS: Record<string, { q: string; a: string }[]> = {
+  'what-is-cpl-commercial-pilot-license': [
+    {
+      q: 'What is a Commercial Pilot License (CPL) in India?',
+      a: 'A Commercial Pilot License (CPL) issued by the DGCA legally authorizes you to fly commercial aircraft for compensation as a First Officer or charter pilot.',
+    },
+    {
+      q: 'How long does it take to get a CPL in India?',
+      a: 'Completing all 6 DGCA ground subjects and 200+ hours of flight training typically takes 18 to 24 months.',
+    },
+  ],
+  'cpl-course-duration-and-syllabus': [
+    {
+      q: 'How many subjects are in the DGCA CPL syllabus?',
+      a: 'The DGCA CPL syllabus covers 6 subjects: Air Navigation, Air Regulations, Aviation Meteorology, Technical General, Technical Specific, and RTR(A).',
+    },
+    {
+      q: 'What is the total duration of a CPL course in India?',
+      a: 'A full CPL course takes 18 to 24 months, including 4–6 months of DGCA ground classes and 8–12 months of flight training.',
+    },
+  ],
+  'dgca-class-2-medical-explained': [
+    {
+      q: 'Who needs a DGCA Class 2 Medical certificate?',
+      a: 'Every aspiring pilot in India must obtain a DGCA Class 2 Medical assessment before starting flight training or applying for a Student Pilot Licence.',
+    },
+    {
+      q: 'How long is a DGCA Class 2 Medical valid?',
+      a: 'For applicants under age 40, a DGCA Class 2 Medical certificate is valid for 24 months (2 years).',
+    },
+  ],
+  'rtr-a-exam-format-syllabus-preparation': [
+    {
+      q: 'Who conducts the RTR(A) exam in India?',
+      a: 'The RTR(A) (Radio Telephony Restricted - Aeronautical) exam is conducted by the Wireless Planning and Coordination (WPC) wing of the Department of Telecommunications.',
+    },
+    {
+      q: 'What are the two parts of the RTR(A) exam?',
+      a: 'Part I is a practical transmission test simulating ATC communication scenarios, and Part II is an oral viva covering radio regulations and standard phraseology.',
+    },
+  ],
+  'can-commerce-arts-students-become-pilots': [
+    {
+      q: 'Can Commerce or Arts students become commercial pilots in India?',
+      a: 'Yes. Commerce and Arts students can clear Physics and Mathematics at the 10+2 level through NIOS (National Institute of Open Schooling) on-demand exams to meet DGCA CPL eligibility.',
+    },
+  ],
+  'a320-vs-boeing-737-type-rating': [
+    {
+      q: 'Which is better in India: A320 or Boeing 737 Type Rating?',
+      a: 'Over 60% of Indian airline fleets operate Airbus A320-family aircraft (IndiGo, Air India), while Boeing 737 NG/MAX fleets are growing with Air India Express, Akasa Air, and SpiceJet. Choose based on your target airline.',
+    },
+  ],
+};
 
 export default async function BlogPostPage(props: Props) {
   const params = await props.params;
@@ -109,6 +166,25 @@ export default async function BlogPostPage(props: Props) {
           })
         }}
       />
+      {BLOG_FAQS[params.slug] && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": BLOG_FAQS[params.slug].map((item) => ({
+                "@type": "Question",
+                "name": item.q,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": item.a,
+                },
+              })),
+            }),
+          }}
+        />
+      )}
 
       {/* HERO */}
       <section className={s.hero}>

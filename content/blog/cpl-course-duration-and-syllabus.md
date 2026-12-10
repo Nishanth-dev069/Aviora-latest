@@ -1,8 +1,8 @@
 ---
-title: CPL Course Duration and Syllabus Explained (2026)
+title: "CPL Course Duration & DGCA Syllabus (All 6 Subjects) in India [2026]"
 tag: Career Guide
 date: 2026-10-10T10:22:34.734Z
-excerpt: 'How long does a CPL course take in India, and what does it cover? Here is a clear breakdown of the duration, DGCA subjects, and flight training requirements.'
+excerpt: "Full 2026 breakdown of CPL course duration in India (18–24 months) and the complete DGCA syllabus across all 6 subjects, simulator hours, and 200-hour flying requirements."
 readTime: 8 min
 img: /uploads/cpl-course-duration-and-syllabus.jpg
 ---
@@ -121,6 +121,4 @@ Not always. Many academies allow students to begin flying while they continue wi
 
 ## Study the Full CPL Syllabus With AVIORA
 
- 
-
-[AVIORA Aviation Academy in Hyderabad offers structured DGCA ground classes](https://avioraaviation.in/programs/pilot-training) covering every subject in the CPL syllabus, taught by experienced airline pilots, with regular mock tests to prepare students for the exams. [Speak to our admissions team to find out about the next batch.](https://avioraaviation.in/admissions)
+Aviora Aviation Academy offers structured [DGCA ground classes in Hyderabad](/programs/pilot-training) and [Commercial Pilot License training](/programs/pilot-training) covering all 6 DGCA subjects with active airline captains and regular mock exams. Explore our [A320 & B737 Type Rating](/programs/type-rating) and [Cabin Crew training](/programs/cabin-crew) pathways, or [speak to our admissions team](/admissions).

@@ -1,8 +1,8 @@
 ---
-title: 'DGCA Class 2 Medical Explained: Who Needs It and Why (2026)'
+title: "DGCA Class 2 Medical Test in India: Doctors List, Tests, Cost & Validity"
 tag: Medical
 date: 2026-11-28T11:23:48.493Z
-excerpt: 'What is the DGCA Class 2 medical, who needs it, and how do you get it? A simple guide to the first medical step on the road to becoming a pilot.'
+excerpt: "Complete 2026 guide to the DGCA Class 2 Medical test in India: how to find DGCA-empaneled doctors, required medical tests, total cost, eGCA process, and validity."
 readTime: 7 min
 img: /uploads/dgca-class-2-medical-explained.png
 ---
@@ -129,6 +129,4 @@ It depends on the finding. Some candidates need further tests or have conditions
 
 ## Get Started With Your Medicals Through AVIORA
 
-&#x20;
-
-[AVIORA Aviation Academy in Hyderabad helps students understand the medical sequence](https://avioraaviation.in/programs/pilot-training), from Class 2 through Class 1, so they can plan the early steps of training with confidence. [Speak to our admissions team to find out about the next batch.](https://avioraaviation.in/admissions)
+[Aviora Aviation Academy guides aspiring pilots through Class 2 and Class 1 medicals alongside Commercial Pilot License training and DGCA ground classes in Hyderabad](/programs/pilot-training), or explore our [Cabin Crew training](/programs/cabin-crew) and [Type Rating programs](/programs/type-rating). [Speak to our admissions team to find out about the next batch.](/admissions)

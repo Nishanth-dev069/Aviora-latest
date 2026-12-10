@@ -128,9 +128,9 @@ export default function TypeRatingPage() {
             <h2 className={s.explainerH2}>The Bridge Between<br /><em>CPL and the Cockpit.</em></h2>
           </div>
           <div className={s.explainerRight}>
-            <p className={s.explainerPara}>A Commercial Pilot Licence authorises you to fly. A type rating authorises you to fly a specific aircraft that requires advanced training — aircraft above 5,700 kg MTOW, multi-crew operations, pressurised jet systems. Every Indian airline hiring today requires an A320, B737, or ATR type rating before a pilot can sit in the right seat.</p>
-            <p className={s.explainerPara}>The training is conducted in a Level D Full Flight Simulator — the highest certification tier available. Inside, the aircraft behaves identically to the real machine. Emergency scenarios, systems failures, instrument approaches, crosswind landings. All executed under the eyes of a Type Rating Instructor with real airline line experience.</p>
-            <p className={s.explainerPara}>Aviora facilitates type rating through vetted partner ATOs with DGCA India recognition. We manage your enrolment, documentation, visa, and pre-departure prep. After your Licence Skill Test, our placement team engages the airlines directly.</p>
+            <p className={s.explainerPara}>A Commercial Pilot Licence authorises you to fly, while a Type Rating course in India qualifies you to command a specific multi-crew jet above 5,700 kg MTOW. Every major Indian airline hiring today requires an Airbus A320, Boeing 737, or ATR type rating before a pilot can enter First Officer line training.</p>
+            <p className={s.explainerPara}>Choosing between an A320 and Boeing 737 career path depends on your target carriers: over 60% of Indian domestic fleets (led by IndiGo and Air India) operate A320-family aircraft, while Boeing 737 NG and MAX fleets are expanding rapidly across Air India Express, Akasa Air, and SpiceJet.</p>
+            <p className={s.explainerPara}>Your Type Rating in India begins with active airline captain mentorship in Hyderabad—covering technical ground prep, airline Standard Operating Procedures (SOPs), and selection coaching—followed by Level D Full Flight Simulator training at vetted DGCA-approved partner ATOs.</p>
           </div>
         </div>
       </section>
@@ -235,6 +235,30 @@ export default function TypeRatingPage() {
               <span>First-Come Allocation</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* FAQS */}
+      <section className={s.aircraftSection}>
+        <div className={s.aircraftHead}>
+          <span className={s.eyebrow}>Frequently Asked Questions</span>
+          <h2 className={s.sectionH2}>Type Rating in India:<br /><em>A320 &amp; B737 FAQs</em></h2>
+        </div>
+        <div className={s.aircraftGrid}>
+          {[
+            { num: '01', title: "What is a Type Rating course in India and why is it mandatory?", desc: "A Type Rating course qualifies a Commercial Pilot Licence (CPL) holder to fly a specific multi-crew jet or turboprop aircraft above 5,700 kg MTOW, such as the Airbus A320, Boeing 737, or ATR 72-600. Indian airlines require a valid type rating before hiring First Officers." },
+            { num: '02', title: "Should I choose an Airbus A320 or Boeing 737 Type Rating in India?", desc: "Both aircraft offer strong career paths in India. Over 60% of Indian airline fleets (IndiGo, Air India, AirAsia) operate A320-family jets, while Boeing 737 NG and MAX fleets are expanding rapidly with Air India Express, Akasa Air, and SpiceJet." },
+            { num: '03', title: "How long does the A320 or B737 Type Rating course take?", desc: "A DGCA-approved Type Rating course typically takes 6 to 10 weeks, comprising 3–4 weeks of technical aircraft systems ground school and a minimum of 32 hours in a Level D Full Flight Simulator (FFS), followed by the DGCA Licence Skill Test." },
+            { num: '04', title: "What are the eligibility requirements for Type Rating in India?", desc: "You must hold a valid DGCA CPL with Instrument Rating (IR) and Multi-Engine Rating (MER), a valid DGCA Class 1 Medical Certificate, at least 200 logged flight hours, and ICAO Level 4+ English proficiency." },
+          ].map((faq, i) => (
+            <div className={s.aircraftCard} key={i}>
+              <div className={s.aircraftCardTop}>
+                <span className={s.aircraftNum}>{faq.num}</span>
+                <span className={s.aircraftType} style={{ fontSize: '18px', lineHeight: 1.35 }}>{faq.title}</span>
+              </div>
+              <p className={s.aircraftDesc}>{faq.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
 

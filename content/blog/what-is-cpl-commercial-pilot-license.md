@@ -1,8 +1,8 @@
 ---
-title: What is CPL? Complete Guide to the Commercial Pilot License (2026)
+title: "What is CPL (Commercial Pilot License)? Eligibility, Duration & Fees [2026]"
 tag: Career Guide
 date: 2026-08-29T18:16:44.620Z
-excerpt: 'A Commercial Pilot Licence, or CPL, is the qualification that allows a pilot to be paid to fly. Here is exactly what it covers, how it works, and how to get one.'
+excerpt: "Everything you need to know about CPL (Commercial Pilot License) in India: 10+2 eligibility, 18–24 month duration, DGCA ground school fees, and 200-hour flying requirements."
 readTime: 8 min
 img: /uploads/what-is-cpl-commercial-pilot-license.jpeg
 ---
@@ -81,6 +81,4 @@ Costs typically range from twenty five to forty five lakh rupees depending on th
 
 ## Start Your CPL Journey With AVIORA
 
- 
-
-[AVIORA Aviation Academy](https://avioraaviation.in/) in Hyderabad runs [DGCA approved ground classes and flight training](https://avioraaviation.in/programs/pilot-training) designed to take students from zero experience through to a Commercial Pilot Licence, with structured batches and guidance at every stage.
+Ready to turn your pilot goal into a cockpit career? Explore Aviora Aviation Academy's [Commercial Pilot License training](/programs/pilot-training) and [DGCA ground classes in Hyderabad](/programs/pilot-training), or plan your post-CPL airline transition with our [A320 & B737 Type Rating preparation](/programs/type-rating).

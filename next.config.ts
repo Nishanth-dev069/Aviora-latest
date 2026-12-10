@@ -39,6 +39,29 @@ const nextConfig: NextConfig = {
   // Consistent URL hygiene
   trailingSlash: false,
 
+  // Permanent 301 redirects for duplicate URLs and canonical host/HTTPS enforcement
+  async redirects() {
+    return [
+      {
+        source: '/boeing-737-vs-airbus-a320-type-rating-which-should-you-choose',
+        destination: '/blog/a320-vs-boeing-737-type-rating',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.avioraaviation.in' }],
+        destination: 'https://avioraaviation.in/:path*',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: [{ type: 'header', key: 'x-forwarded-proto', value: 'http' }],
+        destination: 'https://avioraaviation.in/:path*',
+        permanent: true,
+      },
+    ];
+  },
+
   // TinaCMS rewrites for /admin routing
   async rewrites() {
     return [

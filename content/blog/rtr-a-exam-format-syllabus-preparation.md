@@ -1,8 +1,8 @@
 ---
-title: 'RTR(A) Exam for Pilots in India: Format, Syllabus and Preparation Guide (2026)'
+title: "RTR(A) Exam Syllabus, Format & Preparation Guide for Indian Pilots [2026]"
 tag: DGCA Exams
 date: 2026-11-14T17:11:06.810Z
-excerpt: ' What is the RTR(A) exam, who conducts it, and how should pilots prepare? A clear guide to the format, syllabus, and study approach for aspiring pilots.'
+excerpt: "Complete 2026 RTR(A) exam guide for Indian pilots: WPC Part 1 & Part 2 format, full syllabus, ATC phraseology tips, and how to pass on your first attempt."
 readTime: 7 min
 img: /uploads/rtr-a-exam-format-syllabus-preparation.jpg
 ---
@@ -105,6 +105,4 @@ You can study the written syllabus on your own, but the practical part benefits 
 
 ## Prepare for RTR(A) With AVIORA
 
- 
-
-[AVIORA Aviation Academy in Hyderabad i](https://avioraaviation.in/programs/pilot-training)ncludes radio telephony practice as part of its ground training, with instructors who are working airline pilots, so students can build confidence in standard phraseology well before their exam. [Speak to our admissions team to find out about the next batch.](https://avioraaviation.in/admissions)
+Aviora Aviation Academy includes dedicated RTR(A) radio telephony practice inside our [DGCA ground classes in Hyderabad](/programs/pilot-training) and [Commercial Pilot License training](/programs/pilot-training), led by active airline pilots. Ready for the next step after CPL? Explore our [Type Rating in India](/programs/type-rating) or [speak to our admissions team](/admissions).

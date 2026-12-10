@@ -1,8 +1,8 @@
 ---
-title: "IndiGo Cabin Crew Recruitment Process — Stage-by-Stage Selection Guide (2026)"
+title: "IndiGo Cabin Crew Recruitment Process 2026: Age Limit, Height & Selection"
 tag: "Recruitment"
 date: "2026-03-21T18:30:00.000Z"
-excerpt: "Walk-in drives, group discussion, grooming standards, PI questions, and what IndiGo assessors actually look for on interview day."
+excerpt: "Complete 2026 IndiGo Cabin Crew recruitment guide: exact age limit (18–27), minimum height, walk-in interview rounds, grooming standards, and how to clear selection."
 readTime: "9 min"
 img: "https://images.unsplash.com/photo-1540339832862-474599807836?w=1920&q=60"
 ---
@@ -82,8 +82,8 @@ Aviora Aviation Academy's **Cabin Crew Training Program** is designed specifical
 
 ## Your Aviation Future Starts Today
 
-- **Commercial Pilot Licence (CPL):** Explore our [Pilot Training Program](/programs/pilot-training).
-- **International Flight Training:** Learn about our California flight school pathway in [Global Pilot Training](/programs/global-training).
-- **Meet Our Airline Faculty:** Learn under active aviation professionals on our [Mentors Page](/mentors).
+- **Cabin Crew & Air Hostess Training:** Prepare for IndiGo walk-ins with our 6-month [Cabin Crew Training Institute in Hyderabad](/programs/cabin-crew).
+- **Commercial Pilot License Training:** Explore our [DGCA ground classes in Hyderabad and CPL pathway](/programs/pilot-training).
+- **Type Rating & Airline Prep:** View our [A320 & B737 Type Rating preparation](/programs/type-rating).
 
 Ready to earn your wings with IndiGo? [Apply for Admission](/admissions) or [Contact our Admissions Team](/contact) today.
